@@ -1,0 +1,10 @@
+#!/bin/bash
+echo "========================"
+echo "Cyberlife Foundation Day 4"
+echo "========================"
+echo "User: $(whoami)"
+echo "Date: $(date)"
+echo "Directory: $(pwd)"
+echo ""
+echo "Linux skills building..."
+echo "Blade Wolf incoming."
